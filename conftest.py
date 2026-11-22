@@ -34,8 +34,7 @@ def page(request):
     with sync_playwright() as p:
 
         browser = p.chromium.launch(
-            headless=True
-        )
+            headless=True)
 
         context = browser.new_context()
 
@@ -44,48 +43,27 @@ def page(request):
         context.tracing.start(
             screenshots=True,
             snapshots=True,
-            sources=True
-        )
+            sources=True)
 
-        page.goto(
-            "https://www.saucedemo.com/"
-        )
+        page.goto("https://www.saucedemo.com/")
 
         yield page
 
-        failed = hasattr(
-            request.node,
-            "rep_call"
-        ) and request.node.rep_call.failed
+        failed = hasattr(request.node,"rep_call") and request.node.rep_call.failed
 
         if failed:
 
             test_name = request.node.name
 
-            page.screenshot(
-                path=f"screenshots/{test_name}.png",
-                full_page=True
-            )
+            page.screenshot(path=f"screenshots/{test_name}.png",full_page=True)
 
-        context.tracing.stop(
-            path=f"traces/{request.node.name}.zip"
-        )
+        context.tracing.stop(path=f"traces/{request.node.name}.zip")
 
         browser.close()
 
 
 @pytest.hookimpl(hookwrapper=True)
-def pytest_runtest_makereport(
-    item,
-    call
-):
-
+def pytest_runtest_makereport(item,call):
     outcome = yield
-
     rep = outcome.get_result()
-
-    setattr(
-        item,
-        f"rep_{rep.when}",
-        rep
-    )
+    setattr(item,f"rep_{rep.when}",rep)

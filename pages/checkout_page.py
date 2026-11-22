@@ -25,15 +25,8 @@ class CheckoutPage:
             ".complete-header"
         )
 
-    def enter_customer_details(
-        self,
-        first_name,
-        last_name,
-        postal_code
-    ):
-        self.logger.info(
-            "Entering customer checkout details"
-        )
+    def enter_customer_details(self,first_name,last_name,postal_code):
+        self.logger.info("Entering customer checkout details")
 
         self.first_name.fill(first_name)
         self.last_name.fill(last_name)
@@ -45,11 +38,7 @@ class CheckoutPage:
 
     def place_order(self):
         self.logger.info("Clicking Finish / Place Order")
-
         self.finish_button.click()
-
         expect(self.success_message).to_have_text(
-            "Thank you for your order!"
-        )
-
+            "Thank you for your order!")
         self.logger.info("Order placed successfully")
