@@ -1,0 +1,18 @@
+2026-12-07 21:34:36,531 - INFO - LoginPage - Starting login
+2026-12-07 21:34:36,532 - INFO - LoginPage - Entering username
+2026-12-07 21:34:36,672 - INFO - LoginPage - Entering password
+2026-12-07 21:34:36,731 - INFO - LoginPage - Clicking Login button
+2026-12-07 21:34:36,903 - INFO - LoginPage - Login completed
+2026-12-07 21:34:37,239 - INFO - MenuPage - Opening side menu
+2026-12-07 21:34:37,465 - INFO - MenuPage - Resetting app state
+2026-12-07 21:34:38,477 - INFO - MenuPage - Closing side menu
+2026-12-07 21:35:18,792 - INFO - LoginPage - Starting login
+2026-12-07 21:35:18,793 - INFO - LoginPage - Entering username
+2026-12-07 21:35:18,921 - INFO - LoginPage - Entering password
+2026-12-07 21:35:18,967 - INFO - LoginPage - Clicking Login button
+2026-12-07 21:35:19,071 - INFO - LoginPage - Login completed
+2026-12-07 21:35:19,551 - INFO - MenuPage - Opening side menu
+2026-12-07 21:35:19,649 - INFO - MenuPage - Resetting app state
+2026-12-07 21:35:20,697 - INFO - MenuPage - Closing side menu
+2026-12-07 21:35:20,877 - INFO - MenuPage - Opening side menu
+2026-12-07 21:35:21,278 - INFO - MenuPage - Logging out

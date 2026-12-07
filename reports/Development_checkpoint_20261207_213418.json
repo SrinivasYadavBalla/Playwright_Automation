@@ -1,0 +1,28 @@
+{
+  "specs": {},
+  "functional_spec_count": {},
+  "testsuites": [
+    {
+      "cases": [
+        {
+          "classname": "tests.test_menu",
+          "name": "test_reset_app_state_and_logout",
+          "developer": "-",
+          "test_description": "",
+          "status": "Failed",
+          "logs": "<ul style='list-style-type: none; padding: 0;'></ul>",
+          "details": "Message: AssertionError: Locator expected to be visible\nActual value: <element(s) not found> \nCall log:\n  - LocatorAssertions.to_be_visible with timeout 5000ms\n  -   - waiting for locator(\"[data-test=\\\"add-to-cart-sauce-labs-backpack\\\"]\")\nDetails: page = <Page url='https://www.saucedemo.com/inventory.html'>\n\n    def test_reset_app_state_and_logout(page):\n        login_page = LoginPage(page)\n        login_page.login(\"standard_user\", \"secret_sauce\")\n    \n        page.locator('[data-test=\"add-to-cart-sauce-labs-backpack\"]').click()\n        cart_badge = page.locator('[data-test=\"shopping-cart-badge\"]')\n        expect(cart_badge).to_have_text(\"1\")\n    \n        menu_page = MenuPage(page)\n        menu_page.open_menu()\n        menu_page.reset_app_state()\n        menu_page.close_menu()\n    \n        expect(cart_badge).not_to_be_visible()\n        expect(\n            page.locator('[data-test=\"add-to-cart-sauce-labs-backpack\"]')\n>       ).to_be_visible()\nE       AssertionError: Locator expected to be visible\nE       Actual value: <element(s) not found> \nE       Call log:\nE         - LocatorAssertions.to_be_visible with timeout 5000ms\nE         -   - waiting for locator(\"[data-test=\\\"add-to-cart-sauce-labs-backpack\\\"]\")\n\ntests\\test_menu.py:23: AssertionError",
+          "functional_specifications": [],
+          "categories": []
+        }
+      ]
+    }
+  ],
+  "test_environment": "Development",
+  "timestamp": "07 Dec 2026, 21:34",
+  "img_url": "https://icon.icepanel.io/Technology/svg/pytest.svg",
+  "test_status": "complete",
+  "report_title": "pytest HTML Report",
+  "category_count": {},
+  "all_categories": []
+}
