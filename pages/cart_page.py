@@ -8,13 +8,9 @@ class CartPage:
         self.page = page
         self.logger = get_logger("CartPage")
 
-        self.cart_icon = page.locator(
-            '[data-test="shopping-cart-link"]'
-        )
+        self.cart_icon = page.locator('[data-test="shopping-cart-link"]')
 
-        self.checkout_button = page.locator(
-            '[data-test="checkout"]'
-        )
+        self.checkout_button = page.locator('[data-test="checkout"]')
 
     def open_cart(self):
 

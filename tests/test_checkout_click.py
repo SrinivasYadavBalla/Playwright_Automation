@@ -8,13 +8,11 @@ def test_checkout_click(page):
 
     # Add product
     page.locator(
-        '[data-test="add-to-cart-sauce-labs-backpack"]'
-    ).click()
+        '[data-test="add-to-cart-sauce-labs-backpack"]').click()
 
     # Open cart
     page.locator(
-        '[data-test="shopping-cart-link"]'
-    ).click()
+        '[data-test="shopping-cart-link"]').click()
 
     print("URL:", page.url)
 

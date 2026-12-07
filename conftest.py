@@ -32,33 +32,17 @@ def page(request):
     os.makedirs("traces", exist_ok=True)
 
     with sync_playwright() as p:
-
-        browser = p.chromium.launch(
-            headless=True)
-
+        browser = p.chromium.launch(headless=False)
         context = browser.new_context()
-
         page = context.new_page()
-
-        context.tracing.start(
-            screenshots=True,
-            snapshots=True,
-            sources=True)
-
+        context.tracing.start(screenshots=True,snapshots=True,sources=True)
         page.goto("https://www.saucedemo.com/")
-
         yield page
-
         failed = hasattr(request.node,"rep_call") and request.node.rep_call.failed
-
         if failed:
-
             test_name = request.node.name
-
             page.screenshot(path=f"screenshots/{test_name}.png",full_page=True)
-
         context.tracing.stop(path=f"traces/{request.node.name}.zip")
-
         browser.close()
 
 

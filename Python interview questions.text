@@ -1,0 +1,162 @@
+🧑‍💻 QA Automation Coding Practice Roadmap
+Level 1 — Python fundamentals
+
+Practice these first:
+
+Reverse a string
+Check if a string is palindrome
+Count vowels and consonants
+Count character frequency
+Find the first non-repeating character
+Find duplicate characters
+Remove duplicate characters
+Find the longest word in a sentence
+Reverse words in a sentence
+Check whether two strings are anagrams
+Find the largest number in a list
+Find the second-largest number
+Find the smallest and second-smallest number
+Remove duplicates from a list
+Find duplicate values in a list
+
+Level 2 — Array/List logic:
+
+
+Find pairs whose sum equals a target (Two Sum)
+Move all zeros to the end
+Merge two sorted lists
+Find intersection of two arrays
+Find union of two arrays
+Find missing number from 1..n
+Find common elements in two lists
+Find maximum occurring element
+Find frequency of each element
+Rotate a list
+Find elements that occur only once
+Find the largest difference between two numbers
+Find consecutive numbers - need to practice
+Sort a list without using sort()
+Find k largest elements
+
+
+Level 3 - Dictionary problem tracker- 0/18
+
+1. Access all keys and values
+2. Count the number of keys
+3. Find a key with a particular value
+4. Update dictionary values
+5. Merge two dictionaries
+6. Find duplicate values
+7. Find the key with maximum value
+8. Swap keys and values
+9. Count character frequency using dictionary
+10. Find the first non-repeating character
+11. Group words by their length
+12. Sort dictionary by values
+13. Find common keys between dictionaries
+14. Find missing keys between dictionaries
+15. Compare two API response dictionaries
+16. Compare nested dictionaries
+17. Flatten a nested dictionary
+18. Validate JSON response against expected data
+
+Level 5
+
+1 - What is the difference between a list and a tuple?
+2 - What are Python’s built-in data types?
+3 - How do you implement inheritance and super keyword in Python?
+4 - What is init() in python?
+5 - How do you read and write files in Python?
+6 - What are Fixtures in Pytest? when they are used?
+7 - How do you use yield for WebDriver Setup and Teardown in pytest?
+8 - How do you create a list of dictionaries in Python?
+9 - What is lambda function in Python?
+10 - How Lambda function applies to map() & filter() functions?
+11 - How do you sort a list in Python?
+12 - Is python asynchronous or Synchronous? What is the default type? and what is asyncio?
+13 - Why is the Self convention used in Python? Explain with an example.
+14 - How do you reverse the elements of a list?
+15 - Explain the difference between @classmethod and instance methods.
+16 - What is the use of conftest.py file in Python pytest?
+17 - How do you execute only failed test cases in pytest?
+18 - How do you apply a custom marker to a test case in pytest?
+19 - What is the Python “with” statement designed for?
+20 - How to Handle Exceptions in Python? Where does the finally keyword come into play with exceptions?
+
+
+Level 4 — QA/SDET-oriented problems:
+
+Compare two API response dictionaries
+Compare two JSON responses and report mismatched fields
+Compare two lists of JSON objects
+Find missing records between API response and DB result
+Find extra records between API response and DB result
+Validate required keys in a JSON response
+Validate that API response values match expected values
+Read CSV and filter rows based on a condition
+Find duplicate records in a CSV
+Compare two CSV files
+Generate a Pass/Fail report from comparison results
+Extract specific fields from nested JSON
+Flatten nested JSON
+Find records with missing/null values
+Count HTTP status codes from test results
+Level 4 — OOP for Automation
+Create a LoginPage class
+Create a reusable API client class
+Create a database utility class
+Create a configuration reader class
+Implement inheritance using Page Objects
+Implement encapsulation in an automation framework
+Create a reusable APIRequest class for GET/POST/PUT/DELETE
+Design a simple test-data manager
+Create a logger utility
+Design a mini automation framework structure
+🔥 Start with these 10
+
+Don't try to solve 50 problems at once. Start with:
+
+Day	Problem
+1	Reverse a string
+2	Palindrome
+3	Character frequency
+4	First non-repeating character
+5	Find duplicates
+6	Second-largest number
+7	Two Sum
+8	Move zeros to end
+9	Merge two sorted lists
+10	Compare two lists
+
+Important: For every problem, use this process:
+
+Understand → Think → Write logic/pseudocode → Code → Test with examples → Optimize → Explain aloud
+
+
+
+Morning
+90 min
+Playwright Python
+Learn one concept.
+
+Implement it in your SauceDemo project.
+Practise locators, POM, fixtures, API testing, and debugging.
+
+Evening
+60 min
+Python coding + interview revision
+30 minutes: solve Python coding problems.
+15 minutes: SQL/API testing practice.
+15 minutes: explain your solution aloud and revise interview questions.
+
+Weekend
+3–4 hrs
+Hands-on project + mock interview
+Complete project features.
+Add pytest tests, logging, and reports.
+Practise explaining your framework architecture.
+Push working code to GitHub.
+
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run app.py
