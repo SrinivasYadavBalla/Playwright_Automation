@@ -1,6 +1,5 @@
 from Utils.logger import get_logger
 
-
 class ProductPage:
 
     def __init__(self, page):
@@ -17,5 +16,3 @@ class ProductPage:
         self.logger.info(f"Selecting options")
         # sort_dropdown = page.locator("[data-test='product-sort-container']")
         self.page.locator("[data-test='product-sort-container']").select_option(label="Price (low to high)")
-        
-
