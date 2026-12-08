@@ -87,6 +87,8 @@ The standard SauceDemo flows do not include iframes. The iframe tests use an
 inline demo document to verify Playwright frame interactions without changing
 or misrepresenting SauceDemo behavior.
 
+```
+
 ## Test Reports
 
 The pytest configuration generates a self-contained HTML report at:
