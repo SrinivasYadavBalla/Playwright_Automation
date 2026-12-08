@@ -11,6 +11,7 @@ The project follows the Page Object Model and uses pytest for test discovery and
 - Checkout and order placement
 - Application menu and state reset
 - Playwright iframe and frame-locator examples (isolated demo page)
+- Playwright alert, confirm, and prompt dialog examples (isolated demo page)
 - HTML test reports
 - Screenshots and Playwright traces for test debugging
 - Test execution logging
@@ -81,13 +82,15 @@ Run a test in verbose mode:
 ```powershell
 pytest tests/test_menu.py -v
 pytest tests/test_frames.py -v
+pytest tests/test_dialogs.py -v
 ```
 
 The standard SauceDemo flows do not include iframes. The iframe tests use an
 inline demo document to verify Playwright frame interactions without changing
 or misrepresenting SauceDemo behavior.
 
-```
+The alert and dialog tests also use an inline demo document. They cover accepting
+alerts, accepting or dismissing confirms, and supplying a value to a prompt.
 
 ## Test Reports
 
