@@ -1,5 +1,4 @@
 from playwright.sync_api import expect
-
 from Utils.logger import get_logger
 
 
